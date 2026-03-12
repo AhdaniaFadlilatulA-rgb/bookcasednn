@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Quicksand:wght@400;500;600;700&display=swap');
+
+:root {
+  font-family: 'Quicksand', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  /* Warna background (Light Blue/Alice Blue) */
+  background-color: #f0f8ff; 
+  color: #333;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Judul agar Elegan */
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3.5rem;
+  margin-bottom: 10px;
+}
+
+/* Button agar lebih 'bulat' */
+button {
+  font-family: 'Quicksand', sans-serif;
+  font-weight: 600;
+  border-radius: 20px; 
+  border: none;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05); 
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
